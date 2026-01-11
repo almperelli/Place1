@@ -1,0 +1,63 @@
+# Roblox Studio files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Roblox Studio autosaves
+autosaves/
+
+# Rojo build outputs
+build/
+*.rbxl
+*.rbxlx
+
+# Rojo sourcemap
+sourcemap.json
+
+# Wally (package manager) dependencies
+Packages/
+wally.lock
+
+# Selene (linter) cache
+selene.toml.bak
+
+# Stylua (formatter) cache
+.stylua.toml.bak
+
+# Roblox plugin data
+*.rbxmk.lua
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
